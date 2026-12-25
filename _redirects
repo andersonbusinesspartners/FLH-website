@@ -1,0 +1,52 @@
+# Old feellovehomes.com (WordPress) addresses -> new pages. Permanent (301) so search ranking carries over.
+# Netlify ignores the trailing slash when matching.
+/services/kitchen-remodels              /kitchen-remodeling.html    301
+/services/bathroom-remodels             /bathroom-remodeling.html   301
+/services/insurance-restorations        /restoration.html           301
+/services/home-renovations-remodels     /                           301
+/services/home-additions                /                           301
+/services/new-construction              /                           301
+/services                               /                           301
+/adu-cost-calculator                    /                           301
+/11-19-calc-test                        /                           301
+/new-form-test                          /contact.html               301
+/contact-form                           /contact.html               301
+/contact                                /contact.html               301
+/schedule-consultation                  /contact.html               301
+/schedule-your-onsite-consultation      /contact.html               301
+/about                                  /about.html                 301
+/sample-page                            /                           301
+# Old blog posts that match current services
+/kitchen-remodel-mistakes-to-avoid                      /kitchen-remodel-cost-triangle.html     301
+/bathroom-remodels-what-to-consider-before-you-start    /bathroom-remodel-planning-guide.html  301
+/insurance-restoration-contractors-what-you-need-to-know /restoration.html                      301
+/how-to-pay-for-home-renovation-projects                /blog.html                              301
+/do-i-need-a-permit-home-improvement-permitting-guide   /blog.html                              301
+/are-home-improvements-tax-deductible-2025-guide        /blog.html                              301
+/durham-home-repair-program-funding-for-rehabilitating-your-home /blog.html                     301
+/is-a-home-addition-worth-it                            /blog.html                              301
+/new-construction-costs-for-north-carolina-in-2025      /blog.html                              301
+# Old ADU, tiny home and financing posts (services Feel Love Homes no longer offers)
+/how-much-heloc-can-i-get                               /blog.html  301
+/how-to-finance-an-adu                                  /blog.html  301
+/granny-flat-what-you-need-to-know                      /blog.html  301
+/how-much-profit-can-i-make-from-an-adu                 /blog.html  301
+/accessory-dwelling-unit-contractors                    /blog.html  301
+/is-an-in-law-suite-right-for-you                       /blog.html  301
+/buying-property-vs-building-an-adu-for-a-rental-investment /blog.html 301
+/using-an-adu-as-a-rental-property-a-guide              /blog.html  301
+/why-an-adu-might-be-the-best-place-for-your-business   /blog.html  301
+/why-prefab-adus-arent-the-deal-they-seem-to-be         /blog.html  301
+/an-adu-can-be-a-perfect-oasis-for-artists-and-musicians /blog.html 301
+/adu-as-an-ideal-home-office                            /blog.html  301
+/can-adus-help-north-carolina-housing-costs             /blog.html  301
+/can-i-build-an-adu-on-my-property-in-nc                /blog.html  301
+/tiny-homes-are-having-a-moment-heres-why               /blog.html  301
+/how-much-does-an-adu-cost                              /blog.html  301
+/the-huge-upsides-of-adus-as-an-investment              /blog.html  301
+/adu-rental-how-much-can-you-make                       /blog.html  301
+# Old WordPress system paths
+/category/*     /blog.html  301
+/tag/*          /blog.html  301
+/author/*       /blog.html  301
+/wp-content/*   /           301
