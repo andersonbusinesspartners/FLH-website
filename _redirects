@@ -2,7 +2,7 @@
 # Netlify ignores the trailing slash when matching.
 /services/kitchen-remodels              /kitchen-remodeling.html    301
 /services/bathroom-remodels             /bathroom-remodeling.html   301
-/services/insurance-restorations        /restoration.html           301
+/services/insurance-restorations        /                           301
 /services/home-renovations-remodels     /                           301
 /services/home-additions                /                           301
 /services/new-construction              /                           301
@@ -19,7 +19,7 @@
 # Old blog posts that match current services
 /kitchen-remodel-mistakes-to-avoid                      /kitchen-remodel-cost-triangle.html     301
 /bathroom-remodels-what-to-consider-before-you-start    /bathroom-remodel-planning-guide.html  301
-/insurance-restoration-contractors-what-you-need-to-know /restoration.html                      301
+/insurance-restoration-contractors-what-you-need-to-know /blog.html                             301
 /how-to-pay-for-home-renovation-projects                /blog.html                              301
 /do-i-need-a-permit-home-improvement-permitting-guide   /blog.html                              301
 /are-home-improvements-tax-deductible-2025-guide        /blog.html                              301

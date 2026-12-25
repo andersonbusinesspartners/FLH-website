@@ -7,7 +7,7 @@ Static HTML site for feellovehomes.com: kitchen and bath remodeling in the RDU T
 - Towns: `raleigh`, `durham`, `chapel-hill`, `cary`, `hillsborough`
 - Guides: `blog`, `kitchen-remodel-cost-triangle`, `bathroom-remodel-planning-guide`
 - Other: `privacy`, `thank-you` (form success), `404`
-- `restoration.html` is built but **not linked** from the nav or home page yet (the approved home page says "Kitchens and bathrooms. That is all we do"). Link it once that's decided.
+- `restoration.html` is built but **not linked** anywhere: Todd said (Dec 24) Phillip likely doesn't want restoration listed on this site. Old restoration addresses redirect home. Delete the page before launch unless that changes.
 
 ## Placeholders
 Anything in `[SQUARE BRACKETS]` waits on Phillip: photos, price ranges, timelines, reviews, Google rating, project details, restoration details.
